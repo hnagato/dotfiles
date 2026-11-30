@@ -1108,7 +1108,7 @@ version = "2.6.8"
 backend = "npm:@biomejs/biome"
 
 [[tools."npm:ccusage"]]
-version = "20.0.51"
+version = "20.1.1"
 backend = "npm:ccusage"
 
 [[tools."npm:markdownlint-cli"]]
