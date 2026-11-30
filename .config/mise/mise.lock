@@ -868,47 +868,47 @@ version = "liberica-21.0.6+10"
 backend = "core:java"
 
 [tools.java."platforms.linux-arm64"]
-checksum = "sha1:32b10a97672c3b0066837deaf430dd7b52618f69"
+checksum = "sha256:df822702a93c3262c08be980c85b8efda40fe9ce6149bd97f03eeb5ca922bab5"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-aarch64.tar.gz"
 
 [tools.java."platforms.linux-arm64-musl"]
-checksum = "sha1:db8bae96efe9802bd6dada15513ba087029bcb12"
+checksum = "sha256:41a584b965078327a029abdf372b8e051ac54e3b5991889bfd3e64e9b41b9042"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-aarch64-musl.tar.gz"
 
 [tools.java."platforms.linux-x64"]
-checksum = "sha1:854e27442efaf515c9f15dbc7f4382c7a18be48b"
+checksum = "sha256:0b1221ce28bfbf2c6944d00ea968bc1421f1f8432253fcdb7034943dfa6fb682"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-amd64.tar.gz"
 
 [tools.java."platforms.linux-x64-baseline"]
-checksum = "sha1:854e27442efaf515c9f15dbc7f4382c7a18be48b"
+checksum = "sha256:0b1221ce28bfbf2c6944d00ea968bc1421f1f8432253fcdb7034943dfa6fb682"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-amd64.tar.gz"
 
 [tools.java."platforms.linux-x64-musl"]
-checksum = "sha1:eb2a65dc0d5f3e763e3ee5f072f247d00c2b859e"
+checksum = "sha256:c208fa2f1724ef61756db8c9e35c1668872af5368a7648969845a4d8307d9261"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-x64-musl.tar.gz"
 
 [tools.java."platforms.linux-x64-musl-baseline"]
-checksum = "sha1:eb2a65dc0d5f3e763e3ee5f072f247d00c2b859e"
+checksum = "sha256:c208fa2f1724ef61756db8c9e35c1668872af5368a7648969845a4d8307d9261"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-linux-x64-musl.tar.gz"
 
 [tools.java."platforms.macos-arm64"]
-checksum = "sha1:347d99da2efef158ce1c02c871737ef3254d1701"
+checksum = "sha256:86a040e2555be291d42a302c3b6dcf10ecf2b87149fb25e23a6064e16c999a52"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-macos-aarch64.tar.gz"
 
 [tools.java."platforms.macos-x64"]
-checksum = "sha1:1018e317ae83cf72221f8ded2ab213347802cb5c"
+checksum = "sha256:d8fb58ab2e201e1317eeef916b5da7368aa9736b44807429ccf902eb301aa07e"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-macos-amd64.tar.gz"
 
 [tools.java."platforms.macos-x64-baseline"]
-checksum = "sha1:1018e317ae83cf72221f8ded2ab213347802cb5c"
+checksum = "sha256:d8fb58ab2e201e1317eeef916b5da7368aa9736b44807429ccf902eb301aa07e"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-macos-amd64.tar.gz"
 
 [tools.java."platforms.windows-x64"]
-checksum = "sha1:6ed3a51fc44347ea3186b19ff725ad801b3ef862"
+checksum = "sha256:55951696047718292755145d7e935fae61bb9e62ab9ec71cf115494cb4680a9d"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-windows-amd64.zip"
 
 [tools.java."platforms.windows-x64-baseline"]
-checksum = "sha1:6ed3a51fc44347ea3186b19ff725ad801b3ef862"
+checksum = "sha256:55951696047718292755145d7e935fae61bb9e62ab9ec71cf115494cb4680a9d"
 url = "https://github.com/bell-sw/Liberica/releases/download/21.0.6%2B10/bellsoft-jdk21.0.6%2B10-windows-amd64.zip"
 
 [[tools.jq]]
@@ -1200,6 +1200,10 @@ provenance = "github-attestations"
 [[tools.pre-commit]]
 version = "4.7.0"
 backend = "aqua:pre-commit/pre-commit"
+unsupported_platforms = [
+    "windows-x64",
+    "windows-x64-baseline",
+]
 
 [tools.pre-commit."platforms.linux-arm64"]
 checksum = "sha256:393488513aed286d7a5a978a1fe79b2f5a8802927242a2d241ff10c1a8e8c885"
