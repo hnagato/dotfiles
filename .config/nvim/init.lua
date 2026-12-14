@@ -51,7 +51,9 @@ vim.keymap.set('n', '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower win
 vim.keymap.set('n', '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
 
 -- Save without autocommands (no auto-formatting)
-vim.keymap.set('n', '<leader>w', ':noautocmd w<CR>', { desc = 'Save without autocommands (no auto-formatting)' })
+vim.keymap.set('n', '<leader>w', function()
+  require('external_change').write_noautocmd()
+end, { desc = 'Save without autocommands (no auto-formatting)' })
 
 -- =============================================================================
 -- AUTOCOMMANDS
@@ -65,6 +67,9 @@ vim.api.nvim_create_autocmd('TextYankPost', {
     vim.highlight.on_yank()
   end,
 })
+
+-- Reload files changed outside Neovim; on :w, prefer the external version over unsaved edits
+require('external_change').setup()
 
 -- =============================================================================
 -- PLUGIN MANAGER SETUP
