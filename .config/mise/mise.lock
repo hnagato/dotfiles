@@ -757,74 +757,74 @@ checksum = "sha256:178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1
 url = "https://dl.google.com/go/go1.27.4.windows-amd64.zip"
 
 [[tools.hugo]]
-version = "0.171.1"
+version = "0.171.2"
 backend = "aqua:gohugoio/hugo"
 
 [tools.hugo."platforms.linux-arm64"]
-checksum = "sha256:332a02cf1fb8c15717befab8d80b03d47041820c208f614c6c40e3c424067f6f"
+checksum = "sha256:6cb6c15ee8580429345f576ccb2325524a60bddf9559cbb5c8455d5b2f9d8714"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143112"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674429"
 
 [tools.hugo."platforms.linux-arm64-musl"]
-checksum = "sha256:332a02cf1fb8c15717befab8d80b03d47041820c208f614c6c40e3c424067f6f"
+checksum = "sha256:6cb6c15ee8580429345f576ccb2325524a60bddf9559cbb5c8455d5b2f9d8714"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143112"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674429"
 
 [tools.hugo."platforms.linux-x64"]
-checksum = "sha256:fafdf1a78bb49fcf477407e11cb5a4e746cb819aeb870e80253b9e3a6be3537f"
+checksum = "sha256:00e1b0726d687284446337c5308d53a83e64758825a43248086a121124cf13a1"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143110"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674433"
 
 [tools.hugo."platforms.linux-x64-baseline"]
-checksum = "sha256:fafdf1a78bb49fcf477407e11cb5a4e746cb819aeb870e80253b9e3a6be3537f"
+checksum = "sha256:00e1b0726d687284446337c5308d53a83e64758825a43248086a121124cf13a1"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143110"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674433"
 
 [tools.hugo."platforms.linux-x64-musl"]
-checksum = "sha256:fafdf1a78bb49fcf477407e11cb5a4e746cb819aeb870e80253b9e3a6be3537f"
+checksum = "sha256:00e1b0726d687284446337c5308d53a83e64758825a43248086a121124cf13a1"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143110"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674433"
 
 [tools.hugo."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:fafdf1a78bb49fcf477407e11cb5a4e746cb819aeb870e80253b9e3a6be3537f"
+checksum = "sha256:00e1b0726d687284446337c5308d53a83e64758825a43248086a121124cf13a1"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143110"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674433"
 
 [tools.hugo."platforms.macos-arm64"]
-checksum = "sha256:b73248d5343272af5ba9b7b31910afcb5cee34352ef05a6e3b0a89217abdb6b6"
+checksum = "sha256:0f3ac1f1ed8d12480947a76e55491d454ec3985a744864d0e9ba11b9b7da934d"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143307"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674711"
 
 [tools.hugo."platforms.macos-x64"]
-checksum = "sha256:b73248d5343272af5ba9b7b31910afcb5cee34352ef05a6e3b0a89217abdb6b6"
+checksum = "sha256:0f3ac1f1ed8d12480947a76e55491d454ec3985a744864d0e9ba11b9b7da934d"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143307"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674711"
 
 [tools.hugo."platforms.macos-x64-baseline"]
-checksum = "sha256:b73248d5343272af5ba9b7b31910afcb5cee34352ef05a6e3b0a89217abdb6b6"
+checksum = "sha256:0f3ac1f1ed8d12480947a76e55491d454ec3985a744864d0e9ba11b9b7da934d"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143307"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674711"
 
 [tools.hugo."platforms.windows-x64"]
-checksum = "sha256:5e53229dd0ef03b555647e2694d3e35b8c5abf494d5438f6fe031820201f58ae"
+checksum = "sha256:88ca38ed170d6de4cf011140e080434b9f1904ff41746eb2c536a39c1790f2d6"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_windows-amd64.zip"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143311"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_windows-amd64.zip"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674705"
 
 [tools.hugo."platforms.windows-x64-baseline"]
-checksum = "sha256:5e53229dd0ef03b555647e2694d3e35b8c5abf494d5438f6fe031820201f58ae"
+checksum = "sha256:88ca38ed170d6de4cf011140e080434b9f1904ff41746eb2c536a39c1790f2d6"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_windows-amd64.zip"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/837143311"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.2/hugo_0.171.2_windows-amd64.zip"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/846674705"
 
 [[tools.hyperfine]]
 version = "2.0.0"
@@ -1150,73 +1150,73 @@ version = "16.1.4"
 backend = "npm:textlint"
 
 [[tools.pnpm]]
-version = "12.27.0"
+version = "12.28.0"
 backend = "aqua:pnpm/pnpm"
 
 [tools.pnpm."platforms.linux-arm64"]
-checksum = "sha256:793a9f711e7fad7d13e2feacf2c561a18c86804d86e2cebc35a0d6f036733f8a"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225680"
+checksum = "sha256:ba1f5acb84b931e38fc5271251f8e0664081e2fa2ca4de36dd64063e155d4491"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341900"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-arm64-musl"]
-checksum = "sha256:8182e2397e5bfc81b6db60713330774332f35e680f1dcf838a28a479f6302a29"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225671"
+checksum = "sha256:9b48aadd3f24540599665ad1c5a9656fee7b4efc61e81ff72d5407ea6565e613"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341907"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64"]
-checksum = "sha256:6b0aafd6ce9018203dc8121818f011f74a822dbc55c172f96061f67f9e0d2e0a"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225685"
+checksum = "sha256:1ff4db79e0b3d029189e7c1ae8e23e7de1ea0136f180e7e87fcbb283af1e0ee4"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341906"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-baseline"]
-checksum = "sha256:6b0aafd6ce9018203dc8121818f011f74a822dbc55c172f96061f67f9e0d2e0a"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225685"
+checksum = "sha256:1ff4db79e0b3d029189e7c1ae8e23e7de1ea0136f180e7e87fcbb283af1e0ee4"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341906"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-musl"]
-checksum = "sha256:6e4c6b73b212e31e934eca04574bf59d693f8bd3482c3b74307a46f6f1e53a79"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225682"
+checksum = "sha256:bff945d051b1e7ef84fc075344777cbbad1c0566f9174b8eceb59dd2a63b4630"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341899"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:6e4c6b73b212e31e934eca04574bf59d693f8bd3482c3b74307a46f6f1e53a79"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225682"
+checksum = "sha256:bff945d051b1e7ef84fc075344777cbbad1c0566f9174b8eceb59dd2a63b4630"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341899"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:431f2f78498f9635cee40570bd96d068e6af65a6c4d04cdd138c7ac9ad6b3152"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225664"
+checksum = "sha256:225ea13d30ad851f9a73ef71afb5b99e23516d6ec53ba53f1766d370ef0f3e1c"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341901"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-x64"]
-checksum = "sha256:5f6cffb920d36d58aa042f55dc9edc3ade19b07bd6df8e7c3906a8d9296d50be"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225665"
+checksum = "sha256:6b483fd36d63a64fcf59f33baa51ef780def1b195cc78f34d459328e49984a55"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341898"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-x64-baseline"]
-checksum = "sha256:5f6cffb920d36d58aa042f55dc9edc3ade19b07bd6df8e7c3906a8d9296d50be"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225665"
+checksum = "sha256:6b483fd36d63a64fcf59f33baa51ef780def1b195cc78f34d459328e49984a55"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341898"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.windows-x64"]
-checksum = "sha256:0c8318242fc0e9b023d369385af8287ad48daddc3c51f5c862dbcba19bbcf674"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-win32-x64.zip"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225676"
+checksum = "sha256:5082ff8539cf12b5a47e860c70e474659c9947c0ef73a57dcc8f4dd1ea85c61a"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341893"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.windows-x64-baseline"]
-checksum = "sha256:0c8318242fc0e9b023d369385af8287ad48daddc3c51f5c862dbcba19bbcf674"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-win32-x64.zip"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/832225676"
+checksum = "sha256:5082ff8539cf12b5a47e860c70e474659c9947c0ef73a57dcc8f4dd1ea85c61a"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/847341893"
 provenance = "github-attestations"
 
 [[tools.pre-commit]]
