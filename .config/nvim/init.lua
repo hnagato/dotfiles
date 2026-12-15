@@ -336,14 +336,11 @@ require('lazy').setup({
         jdtls = {},
         bashls = {},
         marksman = {
-          cmd = { 'marksman', 'server', '--config', vim.fn.expand('~/.config/nvim/marksman/global.toml') },
-          root_dir = function(fname)
-            local util = require('lspconfig.util')
-            local root = util.root_pattern('.marksman.toml', '.git')(fname)
-            if root == vim.loop.os_homedir() then
-              return nil
+          root_dir = function(bufnr, on_dir)
+            local root = vim.fs.root(bufnr, { '.marksman.toml', '.git' })
+            if root and root ~= vim.uv.os_homedir() then
+              on_dir(root)
             end
-            return root
           end,
         },
       }
@@ -367,21 +364,15 @@ require('lazy').setup({
       })
       require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
+      -- mason-lspconfig v2 enables servers via vim.lsp.enable, so settings must go through vim.lsp.config
+      vim.lsp.config('*', { capabilities = capabilities })
+      for server_name, server in pairs(servers) do
+        vim.lsp.config(server_name, server)
+      end
+
       require('mason-lspconfig').setup {
         automatic_enable = {
           exclude = { 'fish_lsp', 'kotlin_language_server' },
-        },
-        handlers = {
-          function(server_name)
-            -- Block servers that should not auto-start
-            if server_name == 'fish_lsp' or server_name == 'kotlin_language_server' then
-              return
-            end
-
-            local server = servers[server_name] or {}
-            server.capabilities = vim.tbl_deep_extend('force', {}, capabilities, server.capabilities or {})
-            require('lspconfig')[server_name].setup(server)
-          end,
         },
       }
     end,
