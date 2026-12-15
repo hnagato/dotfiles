@@ -1,0 +1,10 @@
+#!/bin/bash
+# git のコミット署名で使う op-ssh-sign のラッパー
+# op-ssh-sign は SSH_TTY があるときだけ SSH_AUTH_SOCK の agent（転送された agent）で署名する。
+# Rex の端末は SSH ログインではなく SSH_TTY がないので、SSH_AUTH_SOCK の agent に鍵があれば補う
+set -euo pipefail
+
+if [[ -z ${SSH_TTY:-} ]] && ssh-add -l >/dev/null 2>&1; then
+  export SSH_TTY=rex-agent-forward
+fi
+exec /Applications/1Password.app/Contents/MacOS/op-ssh-sign "$@"

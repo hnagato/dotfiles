@@ -35,7 +35,7 @@
 [gpg]
   format = ssh
 [gpg "ssh"]
-  program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+  program = "~/.config/git/ssh-sign"
   allowedSignersFile = ~/.ssh/allowed_signers
 [init]
   defaultBranch = main
