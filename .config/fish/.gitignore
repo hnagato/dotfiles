@@ -38,6 +38,7 @@ functions/*
 !functions/git.fish
 !functions/git_audit.fish
 !functions/rex-lend-agent.fish
+!functions/rex-ssh.fish
 !functions/herdr_tabs_picker.fish
 !functions/herdr_yazi_files_picker.fish
 !functions/push_line.fish
