@@ -757,74 +757,74 @@ checksum = "sha256:d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1
 url = "https://dl.google.com/go/go1.27.5.windows-amd64.zip"
 
 [[tools.hugo]]
-version = "0.172.1"
+version = "0.172.2"
 backend = "aqua:gohugoio/hugo"
 
 [tools.hugo."platforms.linux-arm64"]
-checksum = "sha256:ac7b3ee7428ac10ad8361d1b4799885808c407e0090fb315fd01023bfe20ad29"
+checksum = "sha256:78f45e72941b75b9ebf301bd397758ff66a9f63c95b42ff2feb7113c0838bc66"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325118"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897926"
 
 [tools.hugo."platforms.linux-arm64-musl"]
-checksum = "sha256:ac7b3ee7428ac10ad8361d1b4799885808c407e0090fb315fd01023bfe20ad29"
+checksum = "sha256:78f45e72941b75b9ebf301bd397758ff66a9f63c95b42ff2feb7113c0838bc66"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325118"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897926"
 
 [tools.hugo."platforms.linux-x64"]
-checksum = "sha256:13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f"
+checksum = "sha256:8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325117"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897934"
 
 [tools.hugo."platforms.linux-x64-baseline"]
-checksum = "sha256:13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f"
+checksum = "sha256:8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325117"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897934"
 
 [tools.hugo."platforms.linux-x64-musl"]
-checksum = "sha256:13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f"
+checksum = "sha256:8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325117"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897934"
 
 [tools.hugo."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:13d36715c8ec7a9996fa7a7e37cc16e21d7199f044aabb4a8a3cc139d860f37f"
+checksum = "sha256:8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325117"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897934"
 
 [tools.hugo."platforms.macos-arm64"]
-checksum = "sha256:58ff71b740d8ae13c20c20e7626268c3d8c5bcd90fa6bd77efbdef7df2e31e1c"
+checksum = "sha256:3d87f2f7ec9583e7a3de74378b1e9d8328c254fe7fed3be2554bc30f288ca9a5"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325364"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898153"
 
 [tools.hugo."platforms.macos-x64"]
-checksum = "sha256:58ff71b740d8ae13c20c20e7626268c3d8c5bcd90fa6bd77efbdef7df2e31e1c"
+checksum = "sha256:3d87f2f7ec9583e7a3de74378b1e9d8328c254fe7fed3be2554bc30f288ca9a5"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325364"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898153"
 
 [tools.hugo."platforms.macos-x64-baseline"]
-checksum = "sha256:58ff71b740d8ae13c20c20e7626268c3d8c5bcd90fa6bd77efbdef7df2e31e1c"
+checksum = "sha256:3d87f2f7ec9583e7a3de74378b1e9d8328c254fe7fed3be2554bc30f288ca9a5"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325364"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898153"
 
 [tools.hugo."platforms.windows-x64"]
-checksum = "sha256:1e2bb51f560fe3ad1a59ca562623955fb0d1cde24da0840f3a350f465bc4642e"
+checksum = "sha256:c1fe46a50ec1bf51b9ec65b5e87d3ee7791462ff32a49b3e0ff791589437adbb"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_windows-amd64.zip"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325382"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-amd64.zip"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898190"
 
 [tools.hugo."platforms.windows-x64-baseline"]
-checksum = "sha256:1e2bb51f560fe3ad1a59ca562623955fb0d1cde24da0840f3a350f465bc4642e"
+checksum = "sha256:c1fe46a50ec1bf51b9ec65b5e87d3ee7791462ff32a49b3e0ff791589437adbb"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_windows-amd64.zip"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/866325382"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-amd64.zip"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898190"
 
 [[tools.hyperfine]]
 version = "2.0.0"
@@ -1004,74 +1004,74 @@ url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012788"
 provenance = "github-attestations"
 
 [[tools.lazygit]]
-version = "0.67.0"
+version = "0.68.0"
 backend = "aqua:jesseduffield/lazygit"
 
 [tools.lazygit."platforms.linux-arm64"]
-checksum = "sha256:9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db"
+checksum = "sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212792"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635471"
 
 [tools.lazygit."platforms.linux-arm64-musl"]
-checksum = "sha256:9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db"
+checksum = "sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212792"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635471"
 
 [tools.lazygit."platforms.linux-x64"]
-checksum = "sha256:0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87"
+checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822213003"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
 
 [tools.lazygit."platforms.linux-x64-baseline"]
-checksum = "sha256:0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87"
+checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822213003"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
 
 [tools.lazygit."platforms.linux-x64-musl"]
-checksum = "sha256:0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87"
+checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822213003"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
 
 [tools.lazygit."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87"
+checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822213003"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
 
 [tools.lazygit."platforms.macos-arm64"]
-checksum = "sha256:aa022063125f758ba32acde9f983d86cf61ed29251bc591e15c663ff9db97f08"
+checksum = "sha256:fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212986"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635626"
 
 [tools.lazygit."platforms.macos-x64"]
-checksum = "sha256:3038d8745ae35bba758351995967db76e7c5e8b88da80d0f86fb4f55211754eb"
+checksum = "sha256:c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212794"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635479"
 
 [tools.lazygit."platforms.macos-x64-baseline"]
-checksum = "sha256:3038d8745ae35bba758351995967db76e7c5e8b88da80d0f86fb4f55211754eb"
+checksum = "sha256:c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212794"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635479"
 
 [tools.lazygit."platforms.windows-x64"]
-checksum = "sha256:beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e"
+checksum = "sha256:b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212896"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635618"
 
 [tools.lazygit."platforms.windows-x64-baseline"]
-checksum = "sha256:beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e"
+checksum = "sha256:b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/822212896"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635618"
 
 [[tools.node]]
 version = "26.15.0"
@@ -1126,7 +1126,7 @@ version = "6.3.2"
 backend = "npm:@aku11i/phantom"
 
 [[tools."npm:@biomejs/biome"]]
-version = "2.6.10"
+version = "2.6.11"
 backend = "npm:@biomejs/biome"
 
 [[tools."npm:ccusage"]]
