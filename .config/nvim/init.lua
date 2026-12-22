@@ -1129,7 +1129,7 @@ vim.api.nvim_create_autocmd("FileType", {
       end)
     end, { desc = "[M]arkdown [F]ix lint issues", buffer = true })
 
-    vim.keymap.set("x", "<leader>cc", insert_review_comment, { desc = "[C]omment: insert review comment", buffer = true })
+    vim.keymap.set("x", "<leader>c", insert_review_comment, { desc = "[C]omment: insert review comment", buffer = true })
   end,
 })
 
