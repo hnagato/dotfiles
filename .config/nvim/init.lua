@@ -392,7 +392,6 @@ require('lazy').setup({
     opts = {
       keymap = {
         preset = 'enter',
-        ['<C-e>'] = {},  -- Disable <C-e> for copilot integration
       },
       appearance = {
         use_nvim_cmp_as_default = true,
@@ -951,41 +950,6 @@ require('lazy').setup({
     end,
   },
 
-  -- GitHub Copilot
-  {
-    "zbirenbaum/copilot.lua",
-    cmd = "Copilot",
-    event = "InsertEnter",
-    config = function()
-      require("copilot").setup({
-        filetypes = {
-          gitcommit = true,
-          gitrebase = true,
-        },
-        suggestion = {
-          enabled = true,
-          auto_trigger = true,
-          keymap = {
-            accept = "<C-e>",
-            next = "<M-]>",
-            prev = "<M-[>",
-            dismiss = "<C-]>",
-          },
-        },
-      })
-
-      -- Hide copilot when blink.cmp menu is open to prevent conflicts
-      vim.api.nvim_create_autocmd("User", {
-        pattern = "BlinkCmpMenuOpen",
-        callback = function()
-          if require("copilot.suggestion").is_visible() then
-            require("copilot.suggestion").dismiss()
-          end
-        end,
-      })
-    end,
-  },
-
   -- LazyGit integration
   {
     "kdheepak/lazygit.nvim",
@@ -1076,6 +1040,42 @@ require('lazy').setup({
       keys = '🗝',
       plugin = '🔌',
       runtime = '💻',
+      require = '🌙',
+      source = '📄',
+      start = '🚀',
+      task = '📌',
+      lazy = '💤 ',
+    },
+  },
+})
+
+-- =============================================================================
+-- CUSTOM CONFIGURATION
+-- =============================================================================
+
+-- Custom options
+vim.g.yankring_history_dir = "~/.local/share/nvim/tmp"
+vim.opt.autochdir = false
+
+-- Modified clipboard settings for selective synchronization
+vim.schedule(function()
+  -- Disable automatic clipboard sync
+  vim.opt.clipboard = ""
+
+  -- Explicit clipboard keymaps
+  vim.keymap.set("v", "y", '"+y', { desc = "Yank to system clipboard" })
+  vim.keymap.set("n", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
+  vim.keymap.set("n", "<leader>P", '"+P', { desc = "Paste from system clipboard before cursor" })
+  vim.keymap.set("v", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
+end)
+
+-- Custom keymaps
+vim.keymap.set("n", "<leader>q", ":q!<CR>", { desc = "Force [Q]uit" })
+vim.keymap.set("n", "<leader>k", ":bd<CR>", { desc = "Close buffer" })
+
+-- Diagnostic keymaps
+vim.keymap.set("n", "<leader>o", vim.diagnostic.setloclist, { desc = "[O]pen diagnostic Quickfix list" })
+
 -- Insert `<!-- {selection}: | -->` after the visual selection and start insert mode at `|`
 local insert_review_comment = function()
   local mode = vim.fn.mode()
@@ -1103,44 +1103,6 @@ local insert_review_comment = function()
   vim.cmd("startinsert")
 end
 
-      require = '🌙',
-      source = '📄',
-      start = '🚀',
-      task = '📌',
-      lazy = '💤 ',
-    },
-  },
-})
-
--- =============================================================================
--- CUSTOM CONFIGURATION
--- =============================================================================
-
--- Custom options
-vim.g.yankring_history_dir = "~/.local/share/nvim/tmp"
-vim.opt.autochdir = false
-
--- Modified clipboard settings for selective synchronization
-vim.schedule(function()
-  -- Disable automatic clipboard sync
-  vim.opt.clipboard = ""
-
-  -- Explicit clipboard keymaps
-  vim.keymap.set("v", "y", '"+y', { desc = "Yank to system clipboard" })
-  vim.keymap.set("n", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
-
-    vim.keymap.set("x", "<leader>cc", insert_review_comment, { desc = "[C]omment: insert review comment", buffer = true })
-  vim.keymap.set("n", "<leader>P", '"+P', { desc = "Paste from system clipboard before cursor" })
-  vim.keymap.set("v", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
-end)
-
--- Custom keymaps
-vim.keymap.set("n", "<leader>q", ":q!<CR>", { desc = "Force [Q]uit" })
-vim.keymap.set("n", "<leader>k", ":bd<CR>", { desc = "Close buffer" })
-
--- Diagnostic keymaps
-vim.keymap.set("n", "<leader>o", vim.diagnostic.setloclist, { desc = "[O]pen diagnostic Quickfix list" })
-
 -- Markdown and MDX filetype configuration
 vim.api.nvim_create_autocmd("FileType", {
   pattern = {"markdown", "mdx"},
@@ -1166,6 +1128,8 @@ vim.api.nvim_create_autocmd("FileType", {
         end
       end)
     end, { desc = "[M]arkdown [F]ix lint issues", buffer = true })
+
+    vim.keymap.set("x", "<leader>cc", insert_review_comment, { desc = "[C]omment: insert review comment", buffer = true })
   end,
 })
 
