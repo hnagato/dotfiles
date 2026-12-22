@@ -78,7 +78,7 @@ mise bootstrap status --missing
 ```
 
 - Pass `--skip-dirty`; otherwise uncommitted changes in a declared repository (such as `mise.lock`) stop the repos step.
-- Hooks (fisher, TPM, bat cache, `killall Dock`, and so on) run on every invocation.
+- Hooks (fisher, bat cache, `killall Dock`, and so on) run on every invocation.
 
 ## Not managed
 

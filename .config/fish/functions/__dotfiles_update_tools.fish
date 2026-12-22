@@ -20,6 +20,5 @@ function __dotfiles_update_tools
     __dotfiles_run_update_step "Install locked mise tools" mise install --locked; or return $status
     __dotfiles_run_update_step "Upgrade App Store apps" mas upgrade; or return $status
     __dotfiles_run_update_step "Upgrade gh extensions" gh extension upgrade --all; or return $status
-    __dotfiles_run_update_step "Update tmux plugins" "$HOME/.local/share/tmux/plugins/tpm/bin/update_plugins" all; or return $status
     __dotfiles_run_update_step "Update fish completions" fish_update_completions
 end
