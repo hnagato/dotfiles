@@ -1076,6 +1076,33 @@ require('lazy').setup({
       keys = '🗝',
       plugin = '🔌',
       runtime = '💻',
+-- Insert `<!-- {selection}: | -->` after the visual selection and start insert mode at `|`
+local insert_review_comment = function()
+  local mode = vim.fn.mode()
+  local region_type = mode == "\22" and "v" or mode
+  local pos_v, pos_cur = vim.fn.getpos("v"), vim.fn.getpos(".")
+  local text = table.concat(vim.fn.getregion(pos_v, pos_cur, { type = mode }), "\n")
+  local regions = vim.fn.getregionpos(pos_v, pos_cur, { type = region_type })
+  local last_row, last_col = regions[#regions][2][2], regions[#regions][2][3]
+
+  vim.cmd("normal! \27")
+
+  local suffix = " -->"
+  -- "-->" inside the quoted text would terminate the comment early
+  local comment = vim.split("<!-- " .. text:gsub("%-%->", "-- >") .. ": " .. suffix, "\n")
+  if region_type == "V" then
+    vim.api.nvim_buf_set_lines(0, last_row, last_row, false, comment)
+  else
+    vim.api.nvim_buf_set_text(0, last_row - 1, last_col, last_row - 1, last_col, comment)
+  end
+
+  local is_linewise = region_type == "V"
+  local cursor_row = last_row + #comment - (is_linewise and 0 or 1)
+  local line_offset = (#comment == 1 and not is_linewise) and last_col or 0
+  vim.api.nvim_win_set_cursor(0, { cursor_row, line_offset + #comment[#comment] - #suffix })
+  vim.cmd("startinsert")
+end
+
       require = '🌙',
       source = '📄',
       start = '🚀',
@@ -1101,213 +1128,15 @@ vim.schedule(function()
   -- Explicit clipboard keymaps
   vim.keymap.set("v", "y", '"+y', { desc = "Yank to system clipboard" })
   vim.keymap.set("n", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
+
+    vim.keymap.set("x", "<leader>cc", insert_review_comment, { desc = "[C]omment: insert review comment", buffer = true })
   vim.keymap.set("n", "<leader>P", '"+P', { desc = "Paste from system clipboard before cursor" })
   vim.keymap.set("v", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
 end)
 
-local get_visual_selection_payload = function()
-  local start_row = vim.fn.line("v")
-  local end_row = vim.fn.line(".")
-
-  if start_row > end_row then
-    start_row, end_row = end_row, start_row
-  end
-
-  if start_row == 0 or end_row == 0 then
-    return nil, "No text selected"
-  end
-
-  local file_path = vim.api.nvim_buf_get_name(0)
-  if file_path == nil or file_path == "" then
-    return nil, "Current buffer has no file path"
-  end
-
-  local lines = vim.api.nvim_buf_get_lines(0, start_row - 1, end_row, false)
-  if #lines == 0 then
-    return nil, "No text selected"
-  end
-
-  local location
-  if start_row == end_row then
-    location = string.format("%s:%d", file_path, start_row)
-  else
-    location = string.format("%s:%d-%d", file_path, start_row, end_row)
-  end
-
-  return string.format("From %s\n\n%s", location, table.concat(lines, "\n")), nil
-end
-
-local run_herdr = function(args)
-  local command = vim.list_extend({ "herdr" }, args)
-  local ok, result = pcall(function()
-    return vim.system(command, { text = true }):wait()
-  end)
-  if not ok then
-    return nil, tostring(result)
-  end
-  if result.code ~= 0 then
-    return nil, vim.trim(result.stderr or "herdr command failed")
-  end
-
-  return result.stdout or "", nil
-end
-
-local get_herdr_snapshot = function()
-  local output, command_error = run_herdr({ "api", "snapshot" })
-  if command_error ~= nil then
-    return nil, command_error
-  end
-
-  local ok, response = pcall(vim.json.decode, output)
-  if not ok or type(response) ~= "table" then
-    return nil, "Failed to decode Herdr snapshot"
-  end
-
-  local snapshot = response.result and response.result.snapshot
-  if type(snapshot) ~= "table" or type(snapshot.panes) ~= "table" then
-    return nil, "Herdr snapshot did not include pane information"
-  end
-
-  return snapshot, nil
-end
-
-local is_ai_agent_herdr_pane = function(pane)
-  return type(pane.agent) == "string" and pane.agent ~= ""
-end
-
-local is_active_ai_agent_herdr_pane = function(pane)
-  return pane.agent_status == "working" or pane.agent_status == "blocked"
-end
-
-local describe_ai_agent_herdr_panes = function(panes)
-  local descriptions = vim.tbl_map(function(pane)
-    return string.format("%s (%s, %s)", pane.pane_id, pane.agent, pane.agent_status or "unknown")
-  end, panes)
-  return table.concat(descriptions, ", ")
-end
-
-local last_ai_agent_herdr_pane_id
-
-local find_ai_agent_herdr_pane = function()
-  local current_pane_id = vim.env.HERDR_PANE_ID
-  if current_pane_id == nil or current_pane_id == "" then
-    return nil, "Not running inside Herdr"
-  end
-
-  local snapshot, snapshot_error = get_herdr_snapshot()
-  if snapshot_error ~= nil then
-    return nil, snapshot_error
-  end
-
-  local current_pane
-  for _, pane in ipairs(snapshot.panes) do
-    if pane.pane_id == current_pane_id then
-      current_pane = pane
-      break
-    end
-  end
-  if current_pane == nil then
-    return nil, "Current pane was not found in the Herdr snapshot"
-  end
-
-  local current_tab_candidates = {}
-  local current_space_candidates = {}
-  local last_agent_pane
-  for _, pane in ipairs(snapshot.panes) do
-    if
-      pane.pane_id ~= current_pane_id
-      and pane.workspace_id == current_pane.workspace_id
-      and is_ai_agent_herdr_pane(pane)
-    then
-      table.insert(current_space_candidates, pane)
-      if pane.tab_id == current_pane.tab_id then
-        table.insert(current_tab_candidates, pane)
-      end
-      if pane.pane_id == last_ai_agent_herdr_pane_id then
-        last_agent_pane = pane
-      end
-    end
-  end
-
-  if last_ai_agent_herdr_pane_id ~= nil and last_agent_pane == nil then
-    last_ai_agent_herdr_pane_id = nil
-  end
-
-  if #current_tab_candidates == 1 then
-    return current_tab_candidates[1].pane_id, nil
-  end
-
-  if #current_tab_candidates > 1 then
-    if last_agent_pane ~= nil and last_agent_pane.tab_id == current_pane.tab_id then
-      return last_agent_pane.pane_id, nil
-    end
-
-    local active_candidates = vim.tbl_filter(is_active_ai_agent_herdr_pane, current_tab_candidates)
-    if #active_candidates == 1 then
-      return active_candidates[1].pane_id, nil
-    end
-
-    return nil, "Multiple AI agent panes found in the current Herdr tab: "
-      .. describe_ai_agent_herdr_panes(current_tab_candidates)
-  end
-
-  if last_agent_pane ~= nil then
-    return last_agent_pane.pane_id, nil
-  end
-
-  local active_candidates = vim.tbl_filter(is_active_ai_agent_herdr_pane, current_space_candidates)
-  if #active_candidates == 1 then
-    return active_candidates[1].pane_id, nil
-  end
-
-  if #current_space_candidates == 1 then
-    return current_space_candidates[1].pane_id, nil
-  end
-
-  if #current_space_candidates == 0 then
-    return nil, "No AI agent pane found in the current Herdr space"
-  end
-
-  return nil, "Multiple AI agent panes found in the current Herdr space: "
-    .. describe_ai_agent_herdr_panes(current_space_candidates)
-end
-
-local send_to_ai_agent_herdr_pane = function(text)
-  local target_pane, target_error = find_ai_agent_herdr_pane()
-  if target_error ~= nil then
-    return false, target_error
-  end
-
-  local _, send_error = run_herdr({ "agent", "send", target_pane, text })
-  if send_error ~= nil then
-    return false, send_error
-  end
-
-  last_ai_agent_herdr_pane_id = target_pane
-
-  local _, focus_error = run_herdr({ "agent", "focus", target_pane })
-  if focus_error ~= nil then
-    return false, "Sent selection, but failed to focus AI agent pane: " .. focus_error
-  end
-
-  return true, nil
-end
-
 -- Custom keymaps
 vim.keymap.set("n", "<leader>q", ":q!<CR>", { desc = "Force [Q]uit" })
 vim.keymap.set("n", "<leader>k", ":bd<CR>", { desc = "Close buffer" })
-vim.keymap.set("x", "<leader>cc", function()
-  local payload, payload_error = get_visual_selection_payload()
-  if payload_error ~= nil then
-    vim.notify(payload_error, vim.log.levels.WARN)
-    return
-  end
-
-  local ok, send_error = send_to_ai_agent_herdr_pane(payload)
-  if not ok then
-    vim.notify(send_error or "Failed to send selection to AI agent pane", vim.log.levels.WARN)
-  end
-end, { desc = "[C]ode: send selection to AI agent" })
 
 -- Diagnostic keymaps
 vim.keymap.set("n", "<leader>o", vim.diagnostic.setloclist, { desc = "[O]pen diagnostic Quickfix list" })
