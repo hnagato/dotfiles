@@ -355,9 +355,36 @@ SortColumn = "CPUUsage"
 # macOS デフォルト値: 1
 SortDirection = 0
 
+[bootstrap.macos.defaults."com.superlogical.rex"]
+# Rex の GUI 設定。init.lua の rex.set はまだ GUI 設定を扱えないため defaults で管理する。
+# カスタムテーマは data 型で TOML に書けないため、post-defaults の rex-themes.py で反映する。
+# 型は Rex が書く値に合わせる（フォントサイズなどは real）。反映には Rex の再起動が必要。
+RexAppUpdateChannel = "preview"
+"Workspace.appIcon" = "shell"
+"Workspace.darkThemeID" = "custom-F6971EA2-F517-48B7-80E4-E59329C4475E" # Kanagawa Dragon
+"Workspace.experiments.usesNewQuickSwitcher" = true
+"Workspace.focusFollowsMouse" = true
+"Workspace.inactivePaneFadeMode" = "styling"
+"Workspace.interfaceStyle" = "blendTheme"
+"Workspace.lightThemeID" = "custom-54492F4D-8513-4FAF-BEC1-704F183E3047" # Flexoki Light
+"Workspace.showsActivePaneBorder" = false
+"Workspace.tabIconCount" = 3
+"Workspace.tabStyle" = "vertical"
+"Workspace.terminalCellHeightPercent" = 10.0
+"Workspace.terminalCopyOnSelect" = true
+"Workspace.terminalFallbackFontNames" = ["Juisee"]
+"Workspace.terminalFontName" = "Berkeley Mono"
+"Workspace.terminalFontPointSize" = 15.0
+"Workspace.terminalOptionKeyBehavior" = "leftActsAsAlt"
+"rex.agents.names-sessions" = false
+"rex.developer-mode-enabled" = true
+
 [bootstrap.hooks]
 post-packages = "code --list-extensions | grep -vxFf - ~/.config/mise/vscode-extensions.txt | xargs -n1 code --install-extension || true"
-post-defaults = "killall Dock Finder SystemUIServer PowerChime 2>/dev/null || true"
+post-defaults = [
+  "~/.config/rex/rex-themes.py apply",
+  "killall Dock Finder SystemUIServer PowerChime 2>/dev/null || true",
+]
 post-dotfiles = [
   # bat only discovers custom themes after rebuilding its binary asset cache.
   "command -v bat >/dev/null && bat cache --build >/dev/null",
