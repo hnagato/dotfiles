@@ -20,7 +20,7 @@ ruby = "3.4.13"
 rust = "1.100.1"
 shellcheck = "0.12.0"
 tree-sitter = "0.27.3"
-uv = "0.13.15"
+uv = "0.13.16"
 
 # Homebrew-managed CLIs moved to mise so Renovate can propose version updates.
 bat = "0.27.0"
