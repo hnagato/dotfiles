@@ -1018,6 +1018,25 @@ require('lazy').setup({
     opts = {},
   },
 
+  -- Yank history
+  {
+    "gbprod/yanky.nvim",
+    event = "VeryLazy",
+    dependencies = { "nvim-telescope/telescope.nvim" },
+    opts = {},
+    keys = {
+      {
+        "<leader>p",
+        function()
+          require("telescope").load_extension("yank_history")
+          require("telescope").extensions.yank_history.yank_history()
+        end,
+        mode = { "n", "x" },
+        desc = "Paste from yank history",
+      },
+    },
+  },
+
   -- Kickstart plugins
   require('kickstart.plugins.gitsigns'),
   require('kickstart.plugins.debug'),
@@ -1064,14 +1083,16 @@ vim.schedule(function()
 
   -- Explicit clipboard keymaps
   vim.keymap.set("v", "y", '"+y', { desc = "Yank to system clipboard" })
-  vim.keymap.set("n", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
-  vim.keymap.set("n", "<leader>P", '"+P', { desc = "Paste from system clipboard before cursor" })
-  vim.keymap.set("v", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
+  vim.keymap.set("n", "<leader>y", '"+p', { desc = "Paste from system clipboard" })
+  vim.keymap.set("n", "<leader>Y", '"+P', { desc = "Paste from system clipboard before cursor" })
+  vim.keymap.set("v", "<leader>y", '"+p', { desc = "Paste from system clipboard" })
 end)
 
 -- Custom keymaps
 vim.keymap.set("n", "<leader>q", ":q!<CR>", { desc = "Force [Q]uit" })
 vim.keymap.set("n", "<leader>k", ":bd<CR>", { desc = "Close buffer" })
+vim.keymap.set("n", "<Left>", "<cmd>bp<CR>", { desc = "Previous buffer" })
+vim.keymap.set("n", "<Right>", "<cmd>bn<CR>", { desc = "Next buffer" })
 
 -- Diagnostic keymaps
 vim.keymap.set("n", "<leader>o", vim.diagnostic.setloclist, { desc = "[O]pen diagnostic Quickfix list" })
