@@ -1138,7 +1138,7 @@ version = "0.50.1"
 backend = "npm:markdownlint-cli"
 
 [[tools."npm:markdownlint-cli2"]]
-version = "0.24.2"
+version = "0.25.0"
 backend = "npm:markdownlint-cli2"
 
 [[tools."npm:neovim"]]
