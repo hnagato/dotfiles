@@ -223,74 +223,74 @@ checksum = "sha256:bbef561f5cfc8e778649b65e69c9c6e4c836c0fbe83ee3d0a5128091d797e
 url = "https://github.com/eza-community/eza/releases/download/v0.23.5/eza.exe_x86_64-pc-windows-gnu.tar.gz"
 
 [[tools.fastfetch]]
-version = "2.72.0"
+version = "2.73.0"
 backend = "aqua:fastfetch-cli/fastfetch"
 
 [tools.fastfetch."platforms.linux-arm64"]
-checksum = "sha256:18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4"
+checksum = "sha256:327a87bd69c6b60629a6e49a1725075711586797aeffd07de3e3245ee5a5153b"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440931"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900658352"
 
 [tools.fastfetch."platforms.linux-arm64-musl"]
-checksum = "sha256:18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4"
+checksum = "sha256:327a87bd69c6b60629a6e49a1725075711586797aeffd07de3e3245ee5a5153b"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440931"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900658352"
 
 [tools.fastfetch."platforms.linux-x64"]
-checksum = "sha256:bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083"
+checksum = "sha256:23c232b0099bc34268eb9eb8bf14d4ac5087aef362ed1f6ad76d3cb7c40c1f7b"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440776"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900657757"
 
 [tools.fastfetch."platforms.linux-x64-baseline"]
-checksum = "sha256:bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083"
+checksum = "sha256:23c232b0099bc34268eb9eb8bf14d4ac5087aef362ed1f6ad76d3cb7c40c1f7b"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440776"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900657757"
 
 [tools.fastfetch."platforms.linux-x64-musl"]
-checksum = "sha256:860acb85093577c3b159fe1c4e7911593b9c5b60e324613d14bf5c8b5537a4c2"
+checksum = "sha256:9e7e2bcb66f68864d31d897214acf7984a8bc621700a3a33a201a06865bfd3d9"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-musl-amd64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440004"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-musl-amd64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900656185"
 
 [tools.fastfetch."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:860acb85093577c3b159fe1c4e7911593b9c5b60e324613d14bf5c8b5537a4c2"
+checksum = "sha256:9e7e2bcb66f68864d31d897214acf7984a8bc621700a3a33a201a06865bfd3d9"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-musl-amd64.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440004"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-musl-amd64.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900656185"
 
 [tools.fastfetch."platforms.macos-arm64"]
-checksum = "sha256:6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415"
+checksum = "sha256:4099e8788638264b3c3d291d27e96ea65b5ad0229e7c427c6cd11b35c013e3f7"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440073"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-macos-universal.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900656298"
 
 [tools.fastfetch."platforms.macos-x64"]
-checksum = "sha256:6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415"
+checksum = "sha256:4099e8788638264b3c3d291d27e96ea65b5ad0229e7c427c6cd11b35c013e3f7"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440073"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-macos-universal.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900656298"
 
 [tools.fastfetch."platforms.macos-x64-baseline"]
-checksum = "sha256:6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415"
+checksum = "sha256:4099e8788638264b3c3d291d27e96ea65b5ad0229e7c427c6cd11b35c013e3f7"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803440073"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-macos-universal.tar.gz"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900656298"
 
 [tools.fastfetch."platforms.windows-x64"]
-checksum = "sha256:97f71d460f514acb8405aa861e7a957b8378d79f91ce17adfb1193e32a6b4038"
+checksum = "sha256:a2f8e903b6b853bbd4452aa930428aa0dcdd32a62712b8f57bd4336c5c298eb9"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803439638"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-amd64.zip"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900655243"
 
 [tools.fastfetch."platforms.windows-x64-baseline"]
-checksum = "sha256:97f71d460f514acb8405aa861e7a957b8378d79f91ce17adfb1193e32a6b4038"
+checksum = "sha256:a2f8e903b6b853bbd4452aa930428aa0dcdd32a62712b8f57bd4336c5c298eb9"
 checksum_source = "mise-versions"
-url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip"
-url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/803439638"
+url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-amd64.zip"
+url_api = "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/assets/900655243"
 
 [[tools.fd]]
 version = "10.5.2"
