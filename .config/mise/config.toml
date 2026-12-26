@@ -37,7 +37,7 @@ hyperfine = "2.0.0"
 jq = "1.8.2"
 lazygit = "0.68.0"
 pre-commit = "4.7.0"
-starship = "1.28.0"
+starship = "1.28.1"
 yazi = "26.9.1"
 
 [settings]
