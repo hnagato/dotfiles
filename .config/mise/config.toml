@@ -25,7 +25,7 @@ uv = "0.14.0"
 # Homebrew-managed CLIs moved to mise so Renovate can propose version updates.
 bat = "0.27.0"
 eza = "0.23.5"
-fastfetch = "2.73.0"
+fastfetch = "2.73.1"
 fd = "10.5.2"
 fzf = "0.76.0"
 gh = "2.108.0"
