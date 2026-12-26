@@ -1,5 +1,5 @@
 [tools]
-bun = "1.4.5"
+bun = "1.5.0"
 deno = "2.9.9"
 go = "1.27.5"
 java = "liberica-21.0.6+10"
