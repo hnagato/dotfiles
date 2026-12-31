@@ -1157,7 +1157,7 @@ version = "5.5.0"
 backend = "npm:neovim"
 
 [[tools."npm:textlint"]]
-version = "16.2.0"
+version = "16.2.1"
 backend = "npm:textlint"
 
 [[tools.pnpm]]
@@ -1405,7 +1405,7 @@ checksum = "sha256:228d698c2311dee6207017634faac64a07b7208cdc7a6a50972c4b19d9153
 url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.4.13-1/rubyinstaller-3.4.13-1-x64.7z"
 
 [[tools.rust]]
-version = "1.100.1"
+version = "1.101.0"
 backend = "core:rust"
 
 [[tools.shellcheck]]
