@@ -1015,74 +1015,74 @@ url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012788"
 provenance = "github-attestations"
 
 [[tools.lazygit]]
-version = "0.68.0"
+version = "0.69.0"
 backend = "aqua:jesseduffield/lazygit"
 
 [tools.lazygit."platforms.linux-arm64"]
-checksum = "sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce"
+checksum = "sha256:ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635471"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940846174"
 
 [tools.lazygit."platforms.linux-arm64-musl"]
-checksum = "sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce"
+checksum = "sha256:ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635471"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940846174"
 
 [tools.lazygit."platforms.linux-x64"]
-checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
+checksum = "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845985"
 
 [tools.lazygit."platforms.linux-x64-baseline"]
-checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
+checksum = "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845985"
 
 [tools.lazygit."platforms.linux-x64-musl"]
-checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
+checksum = "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845985"
 
 [tools.lazygit."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
+checksum = "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845985"
 
 [tools.lazygit."platforms.macos-arm64"]
-checksum = "sha256:fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e"
+checksum = "sha256:244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635626"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845890"
 
 [tools.lazygit."platforms.macos-x64"]
-checksum = "sha256:c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901"
+checksum = "sha256:13aa1d55df4105924720168ffcde5ea59d819361854c5189d74806f9221953da"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635479"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940846093"
 
 [tools.lazygit."platforms.macos-x64-baseline"]
-checksum = "sha256:c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901"
+checksum = "sha256:13aa1d55df4105924720168ffcde5ea59d819361854c5189d74806f9221953da"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635479"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940846093"
 
 [tools.lazygit."platforms.windows-x64"]
-checksum = "sha256:b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8"
+checksum = "sha256:b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635618"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845790"
 
 [tools.lazygit."platforms.windows-x64-baseline"]
-checksum = "sha256:b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8"
+checksum = "sha256:b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635618"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845790"
 
 [[tools.node]]
 version = "26.15.1"
