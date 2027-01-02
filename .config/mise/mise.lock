@@ -1157,7 +1157,7 @@ version = "5.5.0"
 backend = "npm:neovim"
 
 [[tools."npm:textlint"]]
-version = "16.2.1"
+version = "16.2.2"
 backend = "npm:textlint"
 
 [[tools.pnpm]]
