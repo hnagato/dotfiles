@@ -198,6 +198,22 @@ local function remapRightCommandHjkl(eventObject, isKeyDown)
   return true, { mappedEvent }
 end
 
+-- Terminals running nvim: ctrl+[ also switches the IME to English (eisu) so that
+-- leaving insert mode never leaves Japanese input on.
+local ctrlBracketEisuBundleIDs = {
+  ["com.superlogical.rex"] = true,
+  ["com.mitchellh.ghostty"] = true,
+}
+
+local function isPlainCtrlBracket(eventObject)
+  if eventObject:getKeyCode() ~= keycodes.map["["] then
+    return false
+  end
+
+  local flags = eventObject:getFlags()
+  return flags.ctrl and not (flags.cmd or flags.alt or flags.shift)
+end
+
 -- Top-level event-tap callback. Routes flagsChanged events to the Command-key
 -- tracker and all other events to the hjkl remapper.
 local function handleKeyboardEvent(eventObject)
@@ -210,6 +226,13 @@ local function handleKeyboardEvent(eventObject)
 
   if eventType == eventTypes.keyDown then
     markPressedCommandsAsUsed()
+
+    if isPlainCtrlBracket(eventObject) then
+      local app = hs.application.frontmostApplication()
+      if app ~= nil and ctrlBracketEisuBundleIDs[app:bundleID()] then
+        sendKeyStroke(keyCode.jisEisu)
+      end
+    end
   end
 
   return remapRightCommandHjkl(eventObject, eventType == eventTypes.keyDown)
